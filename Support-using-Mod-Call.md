@@ -11,7 +11,8 @@ Mod.Call syntax: `"TownNPCCondition", int npcID, string condition`
 Provides the Town NPC specified by the npcID with the given spawn condition. You'll want to pass in a localized string if your mod supports localization. You can also use [Chat Tags](https://terraria.wiki.gg/wiki/Chat#Tags) to include item images, if desired. Try to keep the condition simple and to the point.
 
 ### TownNPCCondition Examples
-[ExampleMod](https://github.com/tModLoader/tModLoader/tree/1.4/ExampleMod) -- Adds ExamplePerson, shows a typical usage, English only.
+[Terraria](https://github.com/JavidPack/Census/blob/1.4/Census.cs#L135) -- Examples of the Terraria Town NPC spawn conditions provided by Cencus.    
+[ExampleMod](https://github.com/tModLoader/tModLoader/tree/1.4/ExampleMod) -- Adds ExamplePerson, shows a typical usage, English only.     
 ```cs
 int npcType = ModContent.NPCType<Content.NPCs.ExamplePerson>();
 string message = $"Have either an Example Item [i:{ModContent.ItemType<Content.Items.ExampleItem>()}] or an Example Block [i:{ModContent.ItemType<Content.Items.Placeable.ExampleBlock>()}] in your inventory";
