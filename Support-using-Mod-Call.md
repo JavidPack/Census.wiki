@@ -12,7 +12,7 @@ Provides the Town NPC specified by the npcID with the given spawn condition. You
 
 ### TownNPCCondition Examples
 [Terraria](https://github.com/JavidPack/Census/blob/1.4/Census.cs#L135) -- Examples of the Terraria Town NPC spawn conditions provided by Cencus.    
-[ExampleMod](https://github.com/tModLoader/tModLoader/tree/1.4/ExampleMod) -- Adds ExamplePerson, shows a typical usage, English only.     
+[ExampleMod](https://github.com/tModLoader/tModLoader/blob/1.4/ExampleMod/Common/Systems/ModIntegrationsSystem.cs#L32) -- Adds ExamplePerson, shows a typical usage, English only.     
 ```cs
 int npcType = ModContent.NPCType<Content.NPCs.ExamplePerson>();
 string message = $"Have either an Example Item [i:{ModContent.ItemType<Content.Items.ExampleItem>()}] or an Example Block [i:{ModContent.ItemType<Content.Items.Placeable.ExampleBlock>()}] in your inventory";
