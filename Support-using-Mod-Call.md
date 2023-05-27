@@ -1,6 +1,8 @@
 # Spawn Condition Support
 Census relies on mods to provide a user-friendly description of the conditions required for a Town NPC to spawn. The user can then see that information in the additional Town NPC portraits that appear in the Housing menu. 
 
+**As of v0.5 for 1.4.4 tModLoader, the information in this wiki article is outdated. Modders don't need to use Mod.Call anymore, just fill out the localization keys that show up in the localization files.**
+
 Modders write `Mod.Call` code in their mod to inform Census of this infomation. `Mod.Call` allows for mods to communicate with each other and cooperate, more info on `Mod.Call` can be learned from the [tModLoader wiki](https://github.com/tModLoader/tModLoader/wiki/Expert-Cross-Mod-Content#call-aka-modcall-intermediate). This guide will go through each `Mod.Call` pattern and corresponding arguments in detail below.
 
 # Mod.Calls
